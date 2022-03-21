@@ -32,3 +32,27 @@ public class Queue<T> implements Iterable<T> {
 ```
 
 Have to use code given and work on queue and stack.
+
+# What is LinkedList?
+
+ an ordered collection that contains many objects of the same type. Data in a Linked List is stored in a sequence of containers.
+
+```
+// create Integer type linked list
+LinkedList<Integer> linkedList = new LinkedList<>();
+
+// create String type linked list
+LinkedList<String> linkedList = new LinkedList<>();
+
+```
+
+# Generics
+
+```
+List list = new LinkedList();
+list.add(new Integer(1)); 
+Integer i = list.iterator().next();
+```
+
+- What generics does is that it makes it possible to create classes that work with different data types.
+- When we write code, through generics we are able to reuse lots of the existing code.
