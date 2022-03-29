@@ -55,3 +55,30 @@ private void tokensToReversePolishNotation () {
               if (token.equals("^")) {
                  answer = Math.pow(number0 , number1);
 ```
+
+## Square Root Function:
+- Experienced difficulty is putting in the same file with the power function. --> ? 
+- Maybe because there cannot be two math functions. 
+
+- Because of this, I had to create CalculatorSqrt.java and copy code with only the "sqrt" case in the code. 
+
+```
+if (token.equals("sqrt")) {
+                  answer = Math.sqrt(one);
+
+              }
+```
+
+## Input/Output Option
+
+- Seperate menu tab to access the input/output functionality.
+
+```
+Scanner sc = new Scanner(System.in);
+       System.out.println("Enter Orginal Expression: ");
+       String normal = sc.nextLine(); 
+       Calculator type = new Calculator(normal);
+       System.out.println(type); 
+``` 
+
+- Using the Calculator.java code and also the use of Java Scanner to be able to input a expression, and then print it out in RPN, Tokenized Form, and the answer to the solution like a calculator would. 
