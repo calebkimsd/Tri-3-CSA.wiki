@@ -30,6 +30,7 @@ public class Bubble {
     }
   }
 }
+
 ```
 - Whole pass is then performed to ensure that the array is fully sorted, and the algorithm knows to stop.
 
@@ -92,8 +93,18 @@ public class Insertion {
 ```
 
 ## What is Merge Sort?
-
-
+ It divides the input array into two halves, calls itself for the two halves, and then merges the two sorted halves. The merge() function is used for merging two halves.
+```
+while (leftIndex < left.size() && rightIndex < right.size()) {
+            if ( (left.get(leftIndex).compareTo(right.get(rightIndex))) < 0) {
+                whole.set(wholeIndex, left.get(leftIndex));
+                leftIndex++;
+            } else {
+                whole.set(wholeIndex, right.get(rightIndex));
+                rightIndex++;
+            }
+            wholeIndex++;
+```
 # Big 0 Notation Comparison / Implementation 
 
 ## Bubble
@@ -109,10 +120,14 @@ public class Insertion {
 - Recording the average time, while also throwing the High and also the Low. 
 
 ## Insertion
-- Big O notation: O(n) 
+- Big O notation: O(n^2) 
 - This O(n) directly means that the sort is proportional to the # of elements that are being sorted. 
 - Worst Case: O(n^2) where it is > than O(n).
 
 ## Merge
+- Big O notation: O(nlog(n))
+- This is faster than O(n) and O(n^2) because we end up multiplying N with Log(n) which would inherently produce a faster time. --> Making this the fastest out of the 4 sorts.
 
-# Conclusion 
+# Conclusion
+
+- COMPARING ALL 4 SORTS, I have come to an conclusion that using Merge Sort is the most efficent in terms of Big O notation. 
