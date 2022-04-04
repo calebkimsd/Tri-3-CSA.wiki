@@ -130,4 +130,4 @@ while (leftIndex < left.size() && rightIndex < right.size()) {
 
 # Conclusion
 
-- COMPARING ALL 4 SORTS, I have come to an conclusion that using Merge Sort is the most efficent in terms of Big O notation. 
+- Conclusion: Merge Sort is the fastest out of all 4 Sorts/n Why? --> Because it has O(nlog(n)) where N is mulitpled to log(n) which will produce a smaller time than O(n)^2 and O(n). Bubble Sort is also super duper slow sometimes --> not efficent!
