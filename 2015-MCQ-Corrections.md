@@ -5,7 +5,7 @@ Corrections:
 ![link](https://files.catbox.moe/m62lbf.jpg)
 
 - Correct Answer: The column index of an element with the largest value in the two-dimensional array (E)
-- Because of the if-statment
+- The code will always return an element with the largest value rather than the smallest value in this 2D array. 
 
 ## #23
 
@@ -19,7 +19,7 @@ Corrections:
 ![link](https://files.catbox.moe/9d59ix.jpg)
 
 - Correct Answer: {1, 2, 3, 5, 4, 6} (B)
-- The Array wil just flip order and print the other way around. 
+- The Array wil just flip order and print the other way around in increasing order. This is because when you go through the code with paper, the for loop iterates through and it prints from [1,6].
 
 ## #32
 
@@ -31,7 +31,7 @@ Corrections:
 ![link](https://files.catbox.moe/2sbk5y.jpg)
 
 - I, II, and III (E)
-- Techinically III is not wrong but all of them work in the given code. All these chunks of code will correctly assign the maximum element of the array to the max. In the first option max = value after the for each loop gives us the max value. In the second option, max = value is given in both if-statements which is iterating through the for each loop. III, I knew was right when I was taking the test. 
+- Techinically III is not wrong but all of them work in the given code. All these chunks of code will correctly assign the maximum element of the array to the max. In the first option, max = value after the for each loop gives us the max value. In the second option, max = value is given in both if-statements which is iterating through the for each loop. III, I knew was right when I was taking the test. 
 
 ## #34
 
