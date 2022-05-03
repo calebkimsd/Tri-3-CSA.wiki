@@ -80,3 +80,48 @@ maxPages = b.getPages();
 {"of", "of", "of", "spring"}
 ```
 - The method assigns the shortest string that occurs in any element of arr between arr[n] and arr[arr.length - 1], inclusive, to result[n]. The shortest string found between arr[0] and arr[3] is "of", so result[0] is assigned the value "of". The shortest string found between arr[1] and arr[3] is also "of", so result[1] is also assigned the value "of". The same is true for the part of the array that begins at index 2 and ends at index 3, so result[2] is also assigned the value "of". In the last iteration of the outer for loop, there are no values to consider after arr[3], so result[3] is assigned the value "spring".
+
+## Question 22
+
+ - Correct Answer: 4 Times
+ - Line 12 is executed each time the variable sm is updated because a new smallest value is found. When j has the value 0, sm is updated for "day" and "of". When j has the value 1, sm is updated for "of". When j has the value 4, sm is updated for "year". When j has any of the values 2, 3, or 5, sm is not updated. Line 12 is executed four times.
+
+## Question 23
+
+- Correct Answer:
+-
+```
+ for (int[] j : arr)
+{
+   for (int k : j)
+   {
+      System.out.print(k + " ");
+   }
+}
+```
+- The outer for loop stores each row of the two-dimensional array in j, a one-dimensional array. The inner for loop stores each element of j in k and prints k.
+
+## Question 24
+
+- Correct Answer: 14
+- Since y is declared as a static variable, it is associated with the class and all objects of the class share the single variable y. Each time a new SomeClass object is instantiated, the value of y is incremented by 1. After the third object is instantiated, the value of y is 3. The call to incrementY with no parameter increments the value of y by 1, and the call to incrementY with a parameter value of 10 adds 10 to the value of y, resulting in 14.
+
+## Question 33
+
+- Correct Answer:
+F J
+
+G K
+
+H L
+- The code segment performs a column-major traversal of the array, beginning with the second column and the second row. For each column, all values in that column after the value in the first row are printed on a single line. The println method call causes data from subsequent columns to appear on new lines in the output.
+
+## Question 37 
+
+- Correct Answer: The sum of all integers from num2 to num3 - 1, inclusive
+- Each iteration of the while loop adds num2 to num1 and then increments num2. The last value assigned to num2 and added to num1 is num3 - 1. Since each value of num2 is added to num1, the code segment computes the sum of the integers from num2 to num3 - 1.
+
+## Question 40
+
+- Correct Answer: The statement in line 3 will cause a compiler error because the message method for obj1 cannot be found.
+- At compile time, methods in or inherited by the declared type determine the correctness of a non-static method call. In line 1, obj1 is declared as an object of type A. Therefore, at compile time, there must be a message method in class A or its superclass. If the message method in class A is removed, the statement in line 3 will no longer compile.
